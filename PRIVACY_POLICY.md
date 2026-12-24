@@ -38,5 +38,5 @@ All app data lives strictly inside your device sandbox:
 
 ## 6. Contact
 - **Developer / Publisher:** GRSNSSS (Saaketh) / VenoxBhs
-- **Support Email:** `[Insert your Play Console support email here]`
+- **Support Email:** `raghavendrabhimanojula@gmail.com`
 - **GitHub Issues:** https://github.com/saakethban/faibilo-browser/issues

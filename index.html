@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Faibilo Browser</title>
+  <style>
+    :root {
+      --bg: #101112;
+      --surface: #17191d;
+      --border: rgba(235, 240, 248, 0.14);
+      --text: #f5f7fa;
+      --muted: #b6bdc9;
+      --accent: #dce0e8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+    header {
+      padding: 28px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--bg);
+      background: var(--accent);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.25;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0;
+    }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      color: var(--text);
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 15px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 0;
+    }
+    li { margin-bottom: 6px; }
+    strong { color: var(--text); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px;
+      background: rgba(255, 255, 255, 0.07);
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: var(--text);
+    }
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <span class="badge">Privacy Policy</span>
+      <h1>Faibilo Browser for Android</h1>
+      <p class="meta">
+        Package: <code>com.saaketh.faibilo</code> · Developer: <strong>GRSNSSS (Saaketh)</strong> · Publisher: <strong>VenoxBhs</strong><br />
+        Effective Date: <strong>December 24, 2026</strong> · Version: <strong>v2.0.4</strong>
+      </p>
+    </header>
+
+    <section>
+      <h2>1. Zero Telemetry &amp; On-Device Privacy</h2>
+      <p>
+        Faibilo Browser is built on a privacy-first architecture with no developer analytics servers, no third-party advertising SDKs, and no behavioral tracking. We do not collect, harvest, sell, rent, or transmit your browsing history, bookmarks, search queries, IP address, or personal data to Faibilo or its publisher.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Data Stored Locally on Your Device</h2>
+      <p>All browser preferences and user state stay strictly on your Android device inside the app's sandbox:</p>
+      <ul>
+        <li><strong>Browsing Settings &amp; Customizations:</strong> Selected theme, launcher icon preference, wallpaper style, search engine choice, and home widget configuration (stored via Android <code>SharedPreferences</code>).</li>
+        <li><strong>Bookmarks, History &amp; Saved Offline Pages:</strong> Stored locally for quick access and offline Reader View.</li>
+        <li><strong>Private Tabs:</strong> Browsing activity inside Private Tabs is never written to Faibilo's browsing history list.</li>
+        <li><strong>Downloaded Files:</strong> Files you choose to download are saved directly to your app Downloads folder on-device.</li>
+        <li><strong>Per-Site Controls:</strong> Site-specific toggles (Shields whitelist, Force Dark mode, JavaScript rule, Desktop lock, Notification permission) are kept locally per domain.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Android Permissions &amp; Why We Request Them</h2>
+      <p>Faibilo only uses Android permissions required to operate a full modern web browser:</p>
+      <ul>
+        <li><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Required to load web pages, perform searches, download files you request, and display connection errors.</li>
+        <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>, <code>VIBRATE</code>):</strong> Used only to display web notifications pushed by websites or completion alerts for your file downloads. You can disable site notifications globally in <em>Settings → Browsing</em> or per site.</li>
+        <li><strong>Camera &amp; Microphone (<code>CAMERA</code>, <code>RECORD_AUDIO</code>, <code>MODIFY_AUDIO_SETTINGS</code>):</strong> Used solely when you use voice search, QR scanning, or visit a website (such as a video-call or media site) that requests camera/microphone access. All hardware sensors are marked optional so devices without them remain supported.</li>
+        <li><strong>Location (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>):</strong> Requested only when a website you visit explicitly asks for location access (for example, maps or local weather) and you allow it.</li>
+        <li><strong>Wake Lock (<code>WAKE_LOCK</code>):</strong> Prevents active user-initiated file downloads from failing prematurely while in progress.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Third-Party Websites, Search Providers &amp; Favicons</h2>
+      <ul>
+        <li><strong>Websites You Visit:</strong> When you navigate to any external URL, Android's system WebView connects directly to that website. Those sites are governed by their own privacy policies and terms.</li>
+        <li><strong>Search Engines:</strong> Queries entered into the search bar are sent only to the search engine you select (Google, DuckDuckGo, or Bing).</li>
+        <li><strong>Site Favicons:</strong> To display crisp website icons on Quick Apps and Bookmarks, Faibilo fetches domain favicons via Google's public favicon endpoint (<code>www.google.com/s2/favicons</code>) containing only the site's domain name.</li>
+        <li><strong>Built-in Shields:</strong> Ad and tracker filtering runs 100% locally on-device against an embedded host list without contacting external filtering servers.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. Google Play Purchases &amp; Payments</h2>
+      <p>
+        If you purchase Faibilo Browser (or any optional paid distribution) through Google Play, payment processing, billing details, receipts, and refunds are handled exclusively by Google Play in accordance with Google's Privacy Policy and Google Play Terms of Service. Faibilo does not receive or store your credit card, bank account, or billing address information.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Deleting Your Data</h2>
+      <p>
+        Because Faibilo has no user accounts or cloud servers, deleting your data is immediate and complete:
+      </p>
+      <ul>
+        <li>Clear history, bookmarks, cookies, and web storage anytime inside the app via <strong>Settings → Data</strong>.</li>
+        <li>Uninstall Faibilo Browser from Android to permanently erase all remaining local app preferences and downloaded sandbox files.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Children's Privacy</h2>
+      <p>
+        Faibilo is a general-purpose web browser intended for users aged 13 and older (or the applicable digital consent age in your region). We do not knowingly collect personal information from children.
+      </p>
+    </section>
+
+    <section>
+      <h2>8. Changes &amp; Contact Information</h2>
+      <p>
+        Updates to this Privacy Policy will be posted on this page with a revised Effective Date. For privacy inquiries, Google Play purchase questions, or security reports:
+      </p>
+      <ul>
+        <li><strong>Developer / Publisher:</strong> GRSNSSS (Saaketh) / VenoxBhs</li>
+        <li><strong>Support Email:</strong> <em>[Replace with your Play Console contact email before publishing]</em></li>
+        <li><strong>Issue Tracker:</strong> <a href="https://github.com/saakethban/faibilo-browser/issues">github.com/saakethban/faibilo-browser/issues</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      © 2026 VenoxBhs · Faibilo Browser · Licensed under Apache License 2.0
+    </footer>
+  </main>
+</body>
+</html>

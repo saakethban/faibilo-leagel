@@ -105,7 +105,7 @@
       <h1>Faibilo Browser for Android</h1>
       <p class="meta">
         Package: <code>com.saaketh.faibilo</code> · Developer: <strong>GRSNSSS (Saaketh)</strong> · Publisher: <strong>VenoxBhs</strong><br />
-        Effective Date: <strong>December 24, 2026</strong> · Version: <strong>v2.0.4</strong>
+        Effective Date: <strong>December 25, 2026</strong> · Version: <strong>v2.0.9+</strong>
       </p>
     </header>
 
@@ -124,6 +124,7 @@
         <li><strong>Bookmarks, History &amp; Saved Offline Pages:</strong> Stored locally for quick access and offline Reader View.</li>
         <li><strong>Private Tabs:</strong> Browsing activity inside Private Tabs is never written to Faibilo's browsing history list.</li>
         <li><strong>Downloaded Files:</strong> Files you choose to download are saved directly to your app Downloads folder on-device.</li>
+        <li><strong>Faibilo Companion AI Weights (Optional):</strong> If you explicitly download Gemma 3 1B (~768.7 MB), weights live strictly inside private app storage (<code>files/ai_models</code>), are excluded from cloud Auto Backup, and are automatically removed if you uninstall the model or the app.</li>
         <li><strong>Per-Site Controls:</strong> Site-specific toggles (Shields whitelist, Force Dark mode, JavaScript rule, Desktop lock, Notification permission) are kept locally per domain.</li>
       </ul>
     </section>
@@ -147,6 +148,7 @@
         <li><strong>Search Engines:</strong> Queries entered into the search bar are sent only to the search engine you select (Google, DuckDuckGo, or Bing).</li>
         <li><strong>Site Favicons:</strong> To display crisp website icons on Quick Apps and Bookmarks, Faibilo fetches domain favicons via Google's public favicon endpoint (<code>www.google.com/s2/favicons</code>) containing only the site's domain name.</li>
         <li><strong>Built-in Shields:</strong> Ad and tracker filtering runs 100% locally on-device against an embedded host list without contacting external filtering servers.</li>
+        <li><strong>Faibilo Companion (On-Device AI):</strong> Chat prompts and answers run 100% offline on your device using Google Gemma 3 1B (Q4_K_M GGUF) and never leave your phone. Only the one-time optional model download connects to Hugging Face (<code>ggml-org/gemma-3-1b-it-GGUF</code>) over TLS after you explicitly accept Google's <a href="https://ai.google.dev/gemma/terms">Gemma Terms of Use</a> and <a href="https://ai.google.dev/gemma/prohibited_use_policy">Prohibited Use Policy</a>.</li>
       </ul>
     </section>
 
@@ -182,7 +184,7 @@
       </p>
       <ul>
         <li><strong>Developer / Publisher:</strong> GRSNSSS (Saaketh) / VenoxBhs</li>
-        <li><strong>Support Email:</strong> <em>raghavendrabhimanojula@gmail.com</em></li>
+        <li><strong>Support Email:</strong> <a href="mailto:raghavendrabhimanojula@gmail.com">raghavendrabhimanojula@gmail.com</a></li>
         <li><strong>Issue Tracker:</strong> <a href="https://github.com/saakethban/faibilo-browser/issues">github.com/saakethban/faibilo-browser/issues</a></li>
       </ul>
     </section>
